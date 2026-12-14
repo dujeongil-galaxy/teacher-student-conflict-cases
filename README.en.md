@@ -28,3 +28,5 @@ Source for this page: https://github.com/dujeongil-galaxy/teacher-student-confli
 ## About languages
 
 The buttons at the top-right of the page switch between 中 / EN / 日本語 / 한국어; the four READMEs match the page languages.
+
+> **AI translation note:** This English README was machine-translated from the Chinese original; if anything differs, the Chinese version prevails.
