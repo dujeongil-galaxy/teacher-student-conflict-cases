@@ -2,6 +2,8 @@
 
 # 两类师生冲突事件 · 对比梳理
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 把两起师生冲突事件（课堂互扇、成绩差别对待）按可核实事实、越界方、责任定性与舆论倾向分栏对照，并如实记录站长的极端观点。
 
 **在线访问：** https://dujeongil-galaxy.github.io/teacher-student-conflict-cases/

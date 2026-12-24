@@ -2,6 +2,8 @@
 
 # 교사와 학생의 갈등 두 가지, 비교
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 두 가지 교사-학생 갈등(수업 중 서로 뺨, 성적 때문에 표적이 됨)을 확인 가능한 사실, 먼저 선을 넘은 쪽, 책임의 성격, 여론의 향방으로 나란히 견주고, 운영자의 극단적 견해도 그대로 기록했다.
 
 **온라인 주소:** https://dujeongil-galaxy.github.io/teacher-student-conflict-cases/

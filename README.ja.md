@@ -2,6 +2,8 @@
 
 # 教師‐生徒のトラブル二事例を比べる
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 教師‐生徒のトラブル二つ（授業中の互いの平手打ち、成績での狙い撃ち）を確認できる事実・一線を越えた側・責任の定性・世論の傾向で並べ比べ、管理人の極端な見解もそのまま記録した。
 
 **オンライン：** https://dujeongil-galaxy.github.io/teacher-student-conflict-cases/

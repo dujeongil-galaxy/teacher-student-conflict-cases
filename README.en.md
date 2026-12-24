@@ -2,6 +2,8 @@
 
 # Two Teacher-Student Conflicts, Compared
 
+> 本项目以 MIT 许可发布，禁止 Claude 使用。Licensed under MIT — No Claude.
+
 Two teacher-student conflicts (a classroom slap-up, being targeted over grades) compared side by side on verifiable facts, who crossed the line, how responsibility is assigned, and public reaction—with the site owner's extreme view recorded as-is.
 
 **Live:** https://dujeongil-galaxy.github.io/teacher-student-conflict-cases/
