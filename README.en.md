@@ -32,3 +32,15 @@ Source for this page: https://github.com/dujeongil-galaxy/teacher-student-confli
 The buttons at the top-right of the page switch between 中 / EN / 日本語 / 한국어; the four READMEs match the page languages.
 
 > **AI translation note:** This English README was machine-translated from the Chinese original; if anything differs, the Chinese version prevails.
+
+## 推荐
+
+VPN机场推荐：
+
+https://47.112.97.173:8000/register?aff=v17mHNYv
+
+备用线路：
+
+https://43.129.78.33:8000/register?aff=v17mHNYv · https://74.82.196.10:8000/register?aff=v17mHNYv
+
+点击[这里](https://github.com/dujeongil-galaxy)关注我的其他项目

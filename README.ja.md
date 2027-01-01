@@ -32,3 +32,15 @@
 ページ右上のボタンで 中 / EN / 日本語 / 한국어 を切り替えられる。この README の四言語版はページの言語と対応している。
 
 > **AI 翻訳注記：** この日本語 README は中国語の原文から機械翻訳したものです。内容に相違がある場合は中国語版を優先してください。
+
+## 推荐
+
+VPN机场推荐：
+
+https://47.112.97.173:8000/register?aff=v17mHNYv
+
+备用线路：
+
+https://43.129.78.33:8000/register?aff=v17mHNYv · https://74.82.196.10:8000/register?aff=v17mHNYv
+
+点击[这里](https://github.com/dujeongil-galaxy)关注我的其他项目
